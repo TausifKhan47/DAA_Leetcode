@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/TausifKhan47/DAA_Leetcode/tree/master/0070-climbing-stairs) |
 | [0372-super-pow](https://github.com/TausifKhan47/DAA_Leetcode/tree/master/0372-super-pow) |
+| [1025-divisor-game](https://github.com/TausifKhan47/DAA_Leetcode/tree/master/1025-divisor-game) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/TausifKhan47/DAA_Leetcode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [4000-largest-integer-with-given-digit-sum](https://github.com/TausifKhan47/DAA_Leetcode/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## Greedy
@@ -172,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/TausifKhan47/DAA_Leetcode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/TausifKhan47/DAA_Leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0338-counting-bits](https://github.com/TausifKhan47/DAA_Leetcode/tree/master/0338-counting-bits) |
+| [1025-divisor-game](https://github.com/TausifKhan47/DAA_Leetcode/tree/master/1025-divisor-game) |
 ## Memoization
 |  |
 | ------- |
@@ -180,4 +182,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0338-counting-bits](https://github.com/TausifKhan47/DAA_Leetcode/tree/master/0338-counting-bits) |
+## Brainteaser
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/TausifKhan47/DAA_Leetcode/tree/master/1025-divisor-game) |
+## Game Theory
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/TausifKhan47/DAA_Leetcode/tree/master/1025-divisor-game) |
+## Impartial Game
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/TausifKhan47/DAA_Leetcode/tree/master/1025-divisor-game) |
 <!---LeetCode Topics End-->
